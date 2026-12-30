@@ -1,0 +1,8 @@
+{
+  "name": "Fitness Studio Flyer Maker",
+  "description": "Customize headlines, services, offers, artwork & themes for printable US Letter and A4 vector fitness flyers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
